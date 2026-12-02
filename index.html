@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yamen Salama — CV</title>
+  <style>
+    :root {
+      --text: #222;
+      --muted: #555;
+      --accent: #1a5fb4;
+      --line: #ddd;
+      --bg: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 16px;
+    }
+    header {
+      text-align: center;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--accent);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2.2rem;
+      letter-spacing: 0.5px;
+    }
+    .contact {
+      margin: 0;
+      color: var(--muted);
+    }
+    .contact a { margin: 0 8px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+    a:hover { text-decoration: underline; }
+    section { margin-top: 32px; }
+    h2 {
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 4px;
+      margin: 0 0 12px;
+    }
+    .entry { margin-bottom: 16px; }
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px 16px;
+    }
+    .entry-title { font-weight: 600; }
+    .entry-date { color: var(--muted); }
+    .entry-sub { color: var(--muted); margin: 0; }
+    .entry p { margin: 4px 0 0; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    @media (max-width: 480px) {
+      main { padding: 24px 16px; }
+      h1 { font-size: 1.8rem; }
+      .contact a { display: block; margin: 4px 0; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Yamen Salama</h1>
+      <p class="contact">
+        <a href="mailto:salamehyamin@gmail.com">salamehyamin@gmail.com</a>
+        <a href="https://github.com/yamiinnn">github.com/yamiinnn</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">AUB Mediterraneo</span>
+          <span class="entry-date">2024 – present</span>
+        </div>
+        <p class="entry-sub">B.Eng. Computer Science and Engineering · Paphos, Cyprus</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">PBS School</span>
+          <span class="entry-date">2014 – 2026</span>
+        </div>
+        <p class="entry-sub">Nablus, Palestine</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Programming:</strong> Python, HTML/CSS</li>
+        <li><strong>Tools:</strong> Git, GitHub, Linux command line</li>
+        <li><strong>Concepts:</strong> Computer networks, cloud computing, version control</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Personal CV Website</span>
+          <a href="https://yamiinnn.github.io/cv">yamiinnn.github.io/cv</a>
+        </div>
+        <p>Built and published with HTML and GitHub Pages.</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">CSEN 100 Lab Work — AUB Mediterraneo</span>
+          <a href="https://github.com/yamiinnn/csen100-lab">github.com/yamiinnn/csen100-lab</a>
+        </div>
+        <p>12 labs covering hardware, networking, cloud VMs, Linux, Python and software engineering.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <ul>
+        <li>[Language — level]</li>
+        <li>[Language — level]</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
